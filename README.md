@@ -1,0 +1,2 @@
+# mirror-app
+Personal blueprint. 
